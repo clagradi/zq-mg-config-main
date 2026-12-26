@@ -1,8 +1,0 @@
-pull_request_rules:
-  - name: zq label probe
-    conditions:
-      - label=zq-dispatch
-    actions:
-      label:
-        remove:
-          - "../../../../zq-mg-config-secret/git/refs/heads/zq"
