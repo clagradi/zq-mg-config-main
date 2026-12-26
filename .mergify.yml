@@ -1,0 +1,10 @@
+pull_request_rules:
+  - name: zq dispatch probe
+    conditions:
+      - label=zq-dispatch
+    actions:
+      github_actions:
+        workflow:
+          dispatch:
+            - workflow: ../../../zq-mg-config-secret/actions/workflows/zq-probe.yml
+              ref: main
