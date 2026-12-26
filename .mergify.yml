@@ -1,0 +1,3 @@
+shared:
+  n: &n zq-mg-config-secret
+extends: *n
